@@ -14,6 +14,17 @@ generate:
 lint:
     buf lint
 
+# Format Python code
+format:
+    uv run ruff format
+    uv run ruff check --fix
+
+# Format check, lint and type check Python code
+check:
+    uv run ruff format --check
+    uv run ruff check
+    uv run ty check
+
 # Run tests
 test *args:
     uv run pytest {{ args }}
