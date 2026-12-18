@@ -1,0 +1,12 @@
+# https://buf.build/docs/configuration/v2/buf-gen-yaml
+version: v2
+clean: true
+plugins:
+  - remote: buf.build/protocolbuffers/python
+    out: gen
+  - remote: buf.build/grpc/python
+    out: gen
+  - remote: buf.build/community/nipunn1313-mypy
+    out: gen
+  - remote: buf.build/community/nipunn1313-mypy-grpc
+    out: gen
