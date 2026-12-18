@@ -15,6 +15,7 @@ just sync         # installs Python and dependencies
 ```sh
 just generate     # regenerate gen/ from protos/
 just lint         # lint protos
+just check        # ruff format, ruff lint, ty
 just test         # run tests
 ```
 
